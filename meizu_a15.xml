@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu/" />
+
+  <!-- Unified open-source Android 15 (LineageOS 22.2) tree for all 10 Meizu devices on Linux 6.18 -->
+  <project path="device/meizu"
+           name="android_device_meizu_a15"
+           remote="remeizu"
+           revision="lineage-22.2"
+           clone-depth="1" />
+</manifest>
