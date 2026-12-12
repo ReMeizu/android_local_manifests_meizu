@@ -6,7 +6,7 @@ path for common code and select different board inputs.
 | Device | Product | Manifest | Build notes |
 | --- | --- | --- | --- |
 | [M5c](https://github.com/ReMeizu/android_device_meizu_m5c) | `m5c` | [meizu_m5c.xml](meizu_m5c.xml) | MT6737M, Linux 4.9, Marshmallow vendor |
-| [MX6](https://github.com/ReMeizu/android_device_meizu_m95) | `m95` | [meizu_m95.xml](meizu_m95.xml) | MT6797, Linux 3.18, [legacy RIL](https://github.com/nomorecoolnicknames/android_hardware_ril/tree/lineage-20.0) |
+| [MX6](https://github.com/ReMeizu/android_device_meizu_m95) | `m95` | [meizu_m95.xml](meizu_m95.xml) | MT6797, Linux 3.18, [legacy RIL](https://github.com/ReMeizu/android_hardware_ril/tree/lineage-20.0) |
 | [M3 Note](https://github.com/ReMeizu/android_device_meizu_m3note) | `m3note` | [meizu_m3note.xml](meizu_m3note.xml) | The boot image contains the M681 device tree. The OTA accepts M681 only. |
 
 ## Build
