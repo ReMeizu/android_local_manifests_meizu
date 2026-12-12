@@ -2,7 +2,7 @@
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu/" />
 
-  <!-- Unified open-source Android 15 (LineageOS 22.2) tree for all 10 Meizu devices on Linux 6.18 -->
+  <!-- Android 15 board configurations, HAL sources and prebuilt kernels -->
   <project path="device/meizu"
            name="android_device_meizu_a15"
            remote="remeizu"
