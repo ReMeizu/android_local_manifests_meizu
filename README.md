@@ -1,4 +1,6 @@
-# Meizu local manifest for LineageOS 22.2
+![ReMeizu · Android local manifests](https://raw.githubusercontent.com/ReMeizu/.github/main/profile/assets/manifests.svg)
+
+[LineageOS 20 · Android 13](https://github.com/ReMeizu/android_local_manifests_meizu/tree/lineage-20.0) &nbsp; / &nbsp; **LineageOS 22.2 · Android 15**
 
 [meizu_a15.xml](meizu_a15.xml) checks out the
 [Android 15 device tree](https://github.com/ReMeizu/android_device_meizu_a15)
@@ -9,5 +11,16 @@ Use the [build instructions and board list](https://github.com/ReMeizu/android_d
 to choose a target. These configurations use permissive SELinux and
 development security services. Hardware validation is incomplete.
 
-For Android 13, use the [LineageOS 20 manifests](https://github.com/ReMeizu/android_local_manifests_meizu/tree/lineage-20.0)
-in a separate checkout.
+## Select a board
+
+After syncing, run one of these commands from the Android source root.
+
+```sh
+python3 device/meizu/tools/families.py --family mt6755
+python3 device/meizu/tools/families.py --family mt6735
+python3 device/meizu/tools/families.py --family mt6797
+```
+
+The output lists the hardware platform, SoC, board and lunch choice.
+For the [complete check](https://github.com/ReMeizu/android_device_meizu_a15#check-a-family),
+omit `--family`. Keep Android 13 and Android 15 in separate checkouts.
