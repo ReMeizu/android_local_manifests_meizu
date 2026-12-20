@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Meizu MX6 (m95) - LineageOS 20.0 -->
+<!-- Verified copy of ReMeizu/android_local_manifests_meizu@lineage-20.0:meizu_m95.xml -->
+<!-- KERNEL SAFETY: SAFE_VERIFIED (6a4581a760d8: bq2589=98, fan5405=0, cgroup_bpf=1, LCT=0, Lenovo=0) -->
+<!-- STATUS: READY_TO_TRIGGER_TC (SELinux Enforcing) -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />
 

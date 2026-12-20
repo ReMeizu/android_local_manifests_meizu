@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ReMeizu Combined Android 13 (LineageOS 20.0) Fleet Local Manifest
+  Covers all 10 LineageOS 20.0 boards with ZERO duplicate target paths:
+    SAFE / HW-VERIFIED (Enforcing): pro7s, m5c
+    SAFE / READY-TC    (Enforcing): m95
+    SAFE / UNBLOCKED   (Permissive): meizu_m6, M6T, l681, m2note (plus unified m3note)
+    BLOCKED_UNSAFE_KERNEL (DO NOT FLASH WITHOUT KERNEL REPLACEMENT):
+      - m681: prebuilt ce9a58acab51 has 0 charger drivers (UNSAFE_NO_CHARGER_DRIVER)
+      - m5s:  prebuilts b605251322d2/7c9cedd37804 carry wrong-board M5c fan5405 (UNSAFE_WRONG_IC_FAN5405)
+
+  NOTES:
+    - m3s and u10 have NO LineageOS 20.0 device/vendor trees (BLOCKED_MISSING_TREE).
+    - Several repos (pro7s, mt675x, m2note/m5s/m681-dev vendors, forge_ims) are PRIVATE in ReMeizu;
+      enable TeamCity USE_SSH_GITHUB=true (ssh-agent) or GitHub PAT for repo sync.
+    - All 28 <project> repo+branch pairs live-verified against github.com/ReMeizu.
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <!-- Shared platform / common / IMS layers -->
+  <remove-project name="LineageOS/android_hardware_ril" />
+  <project path="hardware/ril" name="android_hardware_ril" remote="remeizu" revision="lineage-20.0" />
+  <project path="device/meizu/common" name="android_device_meizu_common" remote="remeizu" revision="lineage-20.0" />
+  <project path="vendor/forge/ims" name="android_vendor_forge_ims" remote="remeizu" revision="lineage-20" />
+
+  <!-- pro7s (MT6757CD) — HW-VERIFIED, SAFE (rt5081), Enforcing -->
+  <project path="device/meizu/pro7s" name="android_device_meizu_pro7s" remote="remeizu" revision="lineage-20" />
+  <project path="kernel/meizu/pro7s" name="android_kernel_meizu_pro7s" remote="remeizu" revision="lineage-20.0" />
+  <project path="vendor/meizu/pro7s" name="android_vendor_meizu_pro7s" remote="remeizu" revision="lineage-20" />
+
+  <!-- m5c (MT6737M) — HW-VERIFIED, SAFE (fan5405), Enforcing -->
+  <project path="device/meizu/m5c" name="android_device_meizu_m5c" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/m5c" name="android_kernel_meizu_m5c" remote="remeizu" revision="lineage-20.0" />
+  <project path="vendor/meizu/m5c" name="android_vendor_meizu_m5c" remote="remeizu" revision="lineage-20.0" />
+
+  <!-- m95 / MX6 (MT6797) — READY-TC, SAFE (bq2589), Enforcing -->
+  <project path="device/meizu/m95" name="android_device_meizu_m95" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/m95" name="android_kernel_meizu_m95" remote="remeizu" revision="lineage-20.0" />
+  <project path="vendor/meizu/m95" name="android_vendor_meizu_m95" remote="remeizu" revision="lineage-20.0" />
+
+  <!-- meizu_m6 & M6T (MT6750) — SAFE (bq2415x + eBPF); self-contained vendor-blobs.mk -->
+  <project path="device/meizu/meizu_m6" name="android_device_meizu_m6" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/meizu_m6" name="android_kernel_meizu_mt675x" remote="remeizu" revision="lineage-18.1-meizu_m6" clone-depth="1" />
+  <project path="device/meizu/M6T" name="android_device_meizu_m6t" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/M6T" name="android_kernel_meizu_mt675x" remote="remeizu" revision="lineage-18.1-M6T" clone-depth="1" />
+
+  <!-- m3note / m681 / l681 (MT6755) — shared kernel/meizu/m681; WARNING: m681 prebuilt has 0 charger drivers -->
+  <project path="device/meizu/m3note" name="android_device_meizu_m3note" remote="remeizu" revision="lineage-20.0" />
+  <project path="vendor/meizu/m3note" name="android_vendor_meizu_m3note" remote="remeizu" revision="lineage-20.0" />
+  <project path="device/meizu/m681" name="android_device_meizu_m681" remote="remeizu" revision="lineage-20.0" />
+  <project path="device/meizu/l681" name="android_device_meizu_l681" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/m681" name="android_kernel_meizu_mt6755" remote="remeizu" revision="lineage-20.0" clone-depth="1" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681-dev" remote="remeizu" revision="lineage-20-treble" />
+
+  <!-- m2note (MT6753) — SAFE (max77819 + eBPF, watch 1536 MiB system ceiling) -->
+  <project path="device/meizu/m2note" name="android_device_meizu_m2note" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/m2note" name="android_kernel_meizu_m2note-3.18-dev" remote="remeizu" revision="forge/m2note-ebpf" clone-depth="1" />
+  <project path="vendor/meizu/m2note" name="android_vendor_meizu_m2note" remote="remeizu" revision="lineage-20" />
+
+  <!-- m5s (MT6753) — WARNING: BLOCKED_UNSAFE_KERNEL (prebuilt carries wrong-board M5c fan5405=31) -->
+  <project path="device/meizu/m5s" name="android_device_meizu_m5s" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/m5s" name="android_kernel_meizu_m5s" remote="remeizu" revision="lineage-20.0-m5s" clone-depth="1" />
+  <project path="vendor/meizu/m5s" name="android_vendor_meizu_m5s" remote="remeizu" revision="lineage-20" />
+</manifest>

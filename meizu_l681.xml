@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M3 Note Intl (l681, MT6755) - LineageOS 20.0 (Android 13)
+  KERNEL SAFETY: SAFE_VERIFIED (los20 prebuilt ec95438926f6: bq24196=105, fan5405=0, LCT=0, Lenovo=0)
+  SELINUX: permissive
+  NOTES:
+    - android_device_meizu_l681@lineage-20.0 shares vendor/meizu/m681 and kernel/meizu/m681
+      with m681 (see device README; unified m3note profile is in meizu_m3note.xml).
+    - Physical L681 bench unit is broken/retired (low trigger priority).
+  ACCESS: vendor/meizu/m681 uses PRIVATE ReMeizu/android_vendor_meizu_m681-dev@lineage-20-treble.
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/common" name="android_device_meizu_common" remote="remeizu" revision="lineage-20.0" />
+  <project path="device/meizu/l681" name="android_device_meizu_l681" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/m681" name="android_kernel_meizu_mt6755" remote="remeizu" revision="lineage-20.0" clone-depth="1" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681-dev" remote="remeizu" revision="lineage-20-treble" />
+</manifest>

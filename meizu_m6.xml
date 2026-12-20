@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M6 (meizu_m6 / M711, MT6750) - LineageOS 20.0 (Android 13)
+  KERNEL SAFETY: SAFE_VERIFIED (los20 prebuilt 12372e3b2acf: bq2415=88, cgroup_bpf=1, LCT=0, Lenovo=0)
+  SELINUX: permissive (BoardConfig.mk)
+  VENDOR NOTE: android_device_meizu_m6@lineage-20.0 is self-contained via vendor-blobs.mk
+               (stage proprietary blobs into device/meizu/meizu_m6/proprietary/).
+               Legacy android_vendor_meizu_m6 only has lineage-15.1 (not inherited here).
+  KERNEL NOTE: android_kernel_meizu_mt675x@lineage-18.1-meizu_m6 (PRIVATE) has arch/ at root,
+               matching TARGET_KERNEL_SOURCE := kernel/meizu/meizu_m6 (headers only; boots prebuilt).
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/common" name="android_device_meizu_common" remote="remeizu" revision="lineage-20.0" />
+  <project path="device/meizu/meizu_m6" name="android_device_meizu_m6" remote="remeizu" revision="lineage-20.0" />
+  <project path="kernel/meizu/meizu_m6" name="android_kernel_meizu_mt675x" remote="remeizu" revision="lineage-18.1-meizu_m6" clone-depth="1" />
+</manifest>

@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Meizu M5c (m5c) - LineageOS 20.0 -->
+<!-- Verified copy of ReMeizu/android_local_manifests_meizu@lineage-20.0:meizu_m5c.xml -->
+<!-- KERNEL SAFETY: SAFE_VERIFIED (fan5405, forge_bootguard, dual-touch GT9xx+FTS; LCT=0, Lenovo=0) -->
+<!-- STATUS: ARTIFACT_HW_VERIFIED (m5c-lineage-20.0-20261220, SELinux Enforcing) -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />
 

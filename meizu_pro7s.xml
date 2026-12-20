@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu PRO 7 Standard (pro7s / M1792L, MT6757CD) - LineageOS 20.0 (Android 13)
+  KERNEL SAFETY: SAFE_VERIFIED (rt5081=268, phantom-charging IRQ fix e8f95d9b3; LCT=0, Lenovo=0)
+  STATUS: ARTIFACT_HW_VERIFIED (pro7s-lineage-20.0-20261219, cold-boot SELinux Enforcing)
+  ACCESS: device/kernel/vendor/forge-ims repos are PRIVATE in ReMeizu (enable SSH/PAT auth).
+  NOTE: lineage_pro7s.mk requires vendor/forge/ims as a real directory (not a symlink)
+        and ReMeizu/android_hardware_ril for BOARD_USES_MTK_LEGACY_RIL.
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <remove-project name="LineageOS/android_hardware_ril" />
+  <project path="hardware/ril" name="android_hardware_ril" remote="remeizu" revision="lineage-20.0" />
+
+  <project path="device/meizu/common" name="android_device_meizu_common" remote="remeizu" revision="lineage-20.0" />
+  <project path="device/meizu/pro7s" name="android_device_meizu_pro7s" remote="remeizu" revision="lineage-20" />
+  <project path="kernel/meizu/pro7s" name="android_kernel_meizu_pro7s" remote="remeizu" revision="lineage-20.0" />
+  <project path="vendor/meizu/pro7s" name="android_vendor_meizu_pro7s" remote="remeizu" revision="lineage-20" />
+  <project path="vendor/forge/ims" name="android_vendor_forge_ims" remote="remeizu" revision="lineage-20" />
+</manifest>
