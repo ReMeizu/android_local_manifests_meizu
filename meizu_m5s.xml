@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M5s (m5s / M1612, MT6753) - LineageOS 16.0 (Android 9 Pie)
+  KERNEL SAFETY: SAFE_VERIFIED (artifacts/los16/m5s 4fb656867aaa: bq2589=62, fan5405=0, LCT=0, Lenovo=0)
+  SELINUX: permissive
+  NOTES:
+    - android_vendor_meizu_m5s (PRIVATE) has no dedicated lineage-16.0 branch;
+      codex/m5s-vendor-lineage18.1-20260928 is the verified vendor blob branch.
+    - Also requires local vendor/mediatek overlay for LineageOS 16.0.
+  ACCESS: kernel (android_kernel_meizu_mt6753) and vendor repos are PRIVATE in ReMeizu.
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/m5s" name="android_device_meizu_m5s" remote="remeizu" revision="lineage-16.0" />
+  <project path="kernel/meizu/m5s" name="android_kernel_meizu_mt6753" remote="remeizu" revision="lineage-16.0-m5s" clone-depth="1" />
+  <project path="vendor/meizu/m5s" name="android_vendor_meizu_m5s" remote="remeizu" revision="codex/m5s-vendor-lineage18.1-20260928" />
+</manifest>

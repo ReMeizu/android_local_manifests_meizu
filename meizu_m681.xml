@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M3 Note CN (m681, MT6755) - LineageOS 16.0 (Android 9 Pie)
+  KERNEL SAFETY: SAFE_VERIFIED (m3note-family-b11r2-p24d 8f5ee891a0c2: sm5414=44, bq24196=64, fan5405=0, LCT=0, Lenovo=0)
+  SELINUX: permissive (enforcing=0)
+  NOTES:
+    - Includes device/meizu/mt6755-common (PRIVATE), kernel/meizu/meizu_m6 (3.18 headers),
+      and kernel/meizu/mt6755 (Linux 4.4 unified M3 Note kernel).
+    - Also requires local vendor/mediatek platform overlay for LineageOS 16.0.
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/mt6755-common" name="android_device_meizu_mt6755-common" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/m681" name="android_device_meizu_m681" remote="remeizu" revision="lineage-16.0" />
+  <project path="kernel/meizu/meizu_m6" name="android_kernel_meizu_m6" remote="remeizu" revision="lineage-16.0" clone-depth="1" />
+  <project path="kernel/meizu/mt6755" name="android_kernel_meizu_mt6755" remote="remeizu" revision="lineage-16.0" clone-depth="1" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681" remote="remeizu" revision="lineage-16.0" />
+</manifest>

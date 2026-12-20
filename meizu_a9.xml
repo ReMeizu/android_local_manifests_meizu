@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ReMeizu Android 9 (LineageOS 16.0) Fleet Manifest (auto-merged, 0 duplicate paths) -->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <remove-project name="LineageOS/android_hardware_ril" />
+
+  <project path="device/meizu/M6T" name="android_device_meizu_m6t" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/l681" name="android_device_meizu_l681" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/m2note" name="android_device_meizu_m2note" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/m3_meizu_m6-common" name="fleet-archive" remote="remeizu" revision="los16-device-meizu-m3_meizu_m6-common/lineage-16.0" clone-depth="1" />
+  <project path="device/meizu/m3note" name="android_device_meizu_m3note" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/m5c" name="android_device_meizu_m5c" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/m5s" name="android_device_meizu_m5s" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/m681" name="android_device_meizu_m681" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/m95" name="fleet-archive" remote="remeizu" revision="los16-device-meizu-m95/lineage-16.0" clone-depth="1" />
+  <project path="device/meizu/meizu_m6" name="android_device_meizu_m6" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/mt6755-common" name="android_device_meizu_mt6755-common" remote="remeizu" revision="lineage-16.0" />
+  <project path="hardware/ril" name="android_hardware_ril" remote="remeizu" revision="lineage-16.0" />
+  <project path="kernel/meizu/M6T" name="android_kernel_meizu_mt675x-dev" remote="remeizu" revision="public-archive/m6t-linux-3.18" clone-depth="1" />
+  <project path="kernel/meizu/m2note" name="android_kernel_meizu_mt6753" remote="remeizu" revision="lineage-16.0-m2note" clone-depth="1" />
+  <project path="kernel/meizu/m5c" name="android_kernel_meizu_mt6737-dev" remote="remeizu" revision="pie-config" clone-depth="1" />
+  <project path="kernel/meizu/m5s" name="android_kernel_meizu_mt6753" remote="remeizu" revision="lineage-16.0-m5s" clone-depth="1" />
+  <project path="kernel/meizu/m95" name="android_kernel_meizu_mt6797-dev" remote="remeizu" revision="charger-mx6" clone-depth="1" />
+  <project path="kernel/meizu/meizu_m6" name="android_kernel_meizu_m6" remote="remeizu" revision="lineage-16.0" clone-depth="1" />
+  <project path="kernel/meizu/mt6755" name="android_kernel_meizu_mt6755" remote="remeizu" revision="lineage-16.0" clone-depth="1" />
+  <project path="vendor/meizu/m2note" name="android_vendor_meizu_m2note" remote="remeizu" revision="codex/m2note-vendor-lineage18.1-20260928" />
+  <project path="vendor/meizu/m3note" name="android_vendor_meizu_m3note" remote="remeizu" revision="lineage-16.0" />
+  <project path="vendor/meizu/m5c" name="fleet-archive" remote="remeizu" revision="los16-vendor-meizu-m5c/los-14.1" clone-depth="1" />
+  <project path="vendor/meizu/m5s" name="android_vendor_meizu_m5s" remote="remeizu" revision="codex/m5s-vendor-lineage18.1-20260928" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681" remote="remeizu" revision="lineage-16.0" />
+  <project path="vendor/meizu/meizu_m6" name="android_vendor_meizu_m6" remote="remeizu" revision="lineage-15.1" />
+  <project path="vendor/remeizu/meizu_mx6_m95" name="meizu_mx6_m95" remote="remeizu" revision="forge/m95-a11" clone-depth="1" />
+</manifest>

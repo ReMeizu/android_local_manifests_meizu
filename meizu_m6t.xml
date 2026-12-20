@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M6T (M6T / M811, MT6750) - LineageOS 16.0 (Android 9 Pie)
+  KERNEL SAFETY: SAFE_VERIFIED (mt6750-family-pie-r1 12366b1a2ef5: bq2415=88, fan5405=0, LCT=0, Lenovo=0)
+  SELINUX: permissive
+  MISSING EXTERNAL INPUTS (NOT ON GITHUB):
+    - No dedicated ReMeizu/android_vendor_meizu_m6t repository exists on GitHub;
+      supply vendor/meizu/M6T (extracted from stock Flyme) and vendor/mediatek locally.
+  NOTES:
+    - android_kernel_meizu_mt675x-dev@public-archive/m6t-linux-3.18 (PRIVATE) contains
+      kernel-3.18/ at repo root, matching TARGET_KERNEL_SOURCE := kernel/meizu/M6T/kernel-3.18.
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/m3_meizu_m6-common" name="fleet-archive" remote="remeizu" revision="los16-device-meizu-m3_meizu_m6-common/lineage-16.0" clone-depth="1" />
+  <project path="device/meizu/M6T" name="android_device_meizu_m6t" remote="remeizu" revision="lineage-16.0" />
+  <project path="kernel/meizu/M6T" name="android_kernel_meizu_mt675x-dev" remote="remeizu" revision="public-archive/m6t-linux-3.18" clone-depth="1" />
+</manifest>

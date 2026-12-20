@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu MX6 (m95 / M685, MT6797) - LineageOS 16.0 (Android 9 Pie)
+  KERNEL SAFETY: SAFE_VERIFIED (a9-trees/m95 b064a90bca82: bq2589=98, fan5405=0, LCT=0, Lenovo=0, dtb_has_fstab=false)
+  SELINUX: Enforcing (androidboot.selinux=permissive dropped 2026-08-16)
+  GROUND TRUTH NOTES:
+    - Live GitHub verification confirmed android_device_meizu_m95-dev@public-archive/lineage-16.0
+      returns HTTP 404; the actual LOS 16.0 device tree lives in PRIVATE
+      ReMeizu/fleet-archive@los16-device-meizu-m95/lineage-16.0.
+    - Non-Treble LOS 16.0 vendor/meizu/m95 lives inside ReMeizu/meizu_mx6_m95@forge/m95-a11
+      under los/vendor/meizu/m95/ (copy into vendor/meizu/m95 or overlay via local-trees;
+      android_vendor_meizu_m95-dev@main is LineageOS 20 Treble).
+    - Requires Python 2.7 / OpenJDK 8 compat container on Ubuntu 24.04 + vendor/mediatek overlay.
+  ACCESS: fleet-archive, mt6797-dev, and meizu_mx6_m95 are PRIVATE in ReMeizu (enable SSH/PAT auth).
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <remove-project name="LineageOS/android_hardware_ril" />
+  <project path="hardware/ril" name="android_hardware_ril" remote="remeizu" revision="lineage-16.0" />
+
+  <project path="device/meizu/m95" name="fleet-archive" remote="remeizu" revision="los16-device-meizu-m95/lineage-16.0" clone-depth="1" />
+  <project path="kernel/meizu/m95" name="android_kernel_meizu_mt6797-dev" remote="remeizu" revision="charger-mx6" clone-depth="1" />
+  <project path="vendor/remeizu/meizu_mx6_m95" name="meizu_mx6_m95" remote="remeizu" revision="forge/m95-a11" clone-depth="1" />
+</manifest>

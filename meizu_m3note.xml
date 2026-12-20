@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M3 Note Unified (m3note: M681 + L681, MT6755) - LineageOS 16.0 (Android 9 Pie)
+  KERNEL SAFETY: SAFE_VERIFIED (m3note-family-b11r2-p24d: sm5414=44, bq24196=64, fan5405=0, LCT=0, Lenovo=0)
+  SELINUX: permissive (enforcing=0)
+  NOTES:
+    - Unified M3 Note build requires both vendor/meizu/m3note (board profiles) and
+      vendor/meizu/m681 (shared proprietary blobs), plus device/meizu/mt6755-common (PRIVATE)
+      and local vendor/mediatek overlay.
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/mt6755-common" name="android_device_meizu_mt6755-common" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/m3note" name="android_device_meizu_m3note" remote="remeizu" revision="lineage-16.0" />
+  <project path="kernel/meizu/meizu_m6" name="android_kernel_meizu_m6" remote="remeizu" revision="lineage-16.0" clone-depth="1" />
+  <project path="kernel/meizu/mt6755" name="android_kernel_meizu_mt6755" remote="remeizu" revision="lineage-16.0" clone-depth="1" />
+  <project path="vendor/meizu/m3note" name="android_vendor_meizu_m3note" remote="remeizu" revision="lineage-16.0" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681" remote="remeizu" revision="lineage-16.0" />
+</manifest>

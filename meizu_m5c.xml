@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M5c (m5c / M710H, MT6737M) - LineageOS 16.0 (Android 9 Pie)
+  KERNEL SAFETY: SAFE_VERIFIED (a9-trees/m5c 4c7428ae4cb7: fan5405=32, LCT=0, Lenovo=0, dtb_has_fstab=false)
+  SELINUX: permissive (BoardConfig.mk)
+  NOTES:
+    - Non-Treble Android 9 build (requires Python 2.7 / OpenJDK 8 compat container on Ubuntu 24.04).
+    - vendor/meizu/m5c lives in PRIVATE ReMeizu/fleet-archive@los16-vendor-meizu-m5c/los-14.1.
+    - External input not in a standalone ReMeizu repo: vendor/mediatek (gunwest los16-a9-platform).
+  ACCESS: kernel and fleet-archive repos are PRIVATE in ReMeizu (enable SSH/PAT auth).
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/m5c" name="android_device_meizu_m5c" remote="remeizu" revision="lineage-16.0" />
+  <project path="kernel/meizu/m5c" name="android_kernel_meizu_mt6737-dev" remote="remeizu" revision="pie-config" clone-depth="1" />
+  <project path="vendor/meizu/m5c" name="fleet-archive" remote="remeizu" revision="los16-vendor-meizu-m5c/los-14.1" clone-depth="1" />
+</manifest>

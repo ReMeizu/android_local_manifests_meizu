@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M3 Note Intl (l681, MT6755) - LineageOS 16.0 (Android 9 Pie)
+  KERNEL SAFETY: SAFE_VERIFIED (m3note-family-b11r2-p24d 57b71d4ec893: sm5414=44, bq24196=64, fan5405=0, LCT=0, Lenovo=0)
+  SELINUX: permissive (enforcing=0)
+  NOTES:
+    - Shares vendor/meizu/m681, device/meizu/mt6755-common (PRIVATE), and kernel/meizu/mt6755.
+    - Physical L681 bench unit is broken/retired. Also requires local vendor/mediatek overlay.
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/mt6755-common" name="android_device_meizu_mt6755-common" remote="remeizu" revision="lineage-16.0" />
+  <project path="device/meizu/l681" name="android_device_meizu_l681" remote="remeizu" revision="lineage-16.0" />
+  <project path="kernel/meizu/meizu_m6" name="android_kernel_meizu_m6" remote="remeizu" revision="lineage-16.0" clone-depth="1" />
+  <project path="kernel/meizu/mt6755" name="android_kernel_meizu_mt6755" remote="remeizu" revision="lineage-16.0" clone-depth="1" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681" remote="remeizu" revision="lineage-16.0" />
+</manifest>
