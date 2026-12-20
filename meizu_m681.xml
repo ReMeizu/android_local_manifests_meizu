@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M3 Note CN (m681, MT6755) - LineageOS 18.1 (Android 11)
+  KERNEL SAFETY: BLOCKED_UNSAFE_KERNEL (SAFE_NO_EBPF_A11 / STAGEABLE_ABI_FIX_44_NO_EBPF)
+    - WARNING: Archived a11-trees/m681 4.9 prebuilt ce9a58acab51 has 0 charger IC drivers
+      (SUPERSEDED_BY_M3NOTE).
+    - Unified a11-trees/m3note 4.4.15 kernel 8e6635a539c0 is charger-safe (sm5414=44,
+      bq24196=62, LCT=0, Lenovo=0) but lacks cgroup_bpf; requires 4.9 E2 kernel paired with
+      configfs USB ramdisk (or explicit ALLOW_NO_EBPF=true test waiver) plus fix_a11_safety.py
+      ABI remediation (TARGET_2ND_ARCH_VARIANT: armv7-a-neon -> armv8-a).
+  ACCESS: kernel and vendor repos are PRIVATE in ReMeizu (enable SSH/PAT auth).
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/m681" name="android_device_meizu_m681" remote="remeizu" revision="lineage-18.1" />
+  <project path="kernel/meizu/m681" name="android_kernel_meizu_mt6755-dev" remote="remeizu" revision="forge/m681-49-headers" clone-depth="1" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681-dev" remote="remeizu" revision="codex/m681-vendor-lineage-18.1-20260928" />
+</manifest>

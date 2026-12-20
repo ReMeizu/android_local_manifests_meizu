@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M5c (m5c / M710H, MT6737M) - LineageOS 18.1 (Android 11)
+  KERNEL SAFETY: SAFE_VERIFIED
+    - R33 prebuilt kernel 4eb05dbc846d: fan5405=33, cgroup_bpf=2, LCT=0, Lenovo=0.
+    - SELinux permissive by default (boot-enforcing.img / M5C_A11_ENFORCING=true staged).
+  NOTES:
+    - Non-Treble A11 build; vendor/mediatek (RIL, wlan HAL, symbol shims) is not in a standalone
+      ReMeizu repo and must be overlaid alongside this manifest.
+    - Kernel and vendor repos are PRIVATE in ReMeizu (enable SSH/PAT auth).
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/m5c" name="android_device_meizu_m5c" remote="remeizu" revision="lineage-18.1" />
+  <project path="kernel/meizu/m5c" name="android_kernel_meizu_mt6737-dev" remote="remeizu" revision="charger-m5c" clone-depth="1" />
+  <project path="vendor/meizu/m5c" name="android_vendor_meizu_m5c-archive" remote="remeizu" revision="vendor/m5c-a11-elf-dependencies-oct09" />
+</manifest>

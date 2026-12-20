@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Meizu M3 Note Intl (l681, MT6755) - LineageOS 18.1 (Android 11)
+  KERNEL SAFETY: BLOCKED_UNSAFE_KERNEL (SAFE_NO_EBPF_A11 / STAGEABLE_ABI_FIX_44_NO_EBPF)
+    - Archived a11-trees/l681 3.10.72 kernel is superseded by unified m3note 4.4.15
+      (9a4728aa80f1: bq24196=61, LCT=0, Lenovo=0) which lacks cgroup_bpf.
+    - Requires eBPF 4.9 E2 kernel + configfs USB ramdisk (or explicit ALLOW_NO_EBPF=true waiver).
+    - Shares vendor/meizu/m681 and kernel/meizu/m681 with m681. Physical L681 unit is retired.
+  ACCESS: kernel and vendor repos are PRIVATE in ReMeizu (enable SSH/PAT auth).
+-->
+<manifest>
+  <remote name="remeizu" fetch="https://github.com/ReMeizu" />
+
+  <project path="device/meizu/l681" name="android_device_meizu_l681" remote="remeizu" revision="lineage-18.1" />
+  <project path="kernel/meizu/m681" name="android_kernel_meizu_mt6755-dev" remote="remeizu" revision="forge/m681-49-headers" clone-depth="1" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681-dev" remote="remeizu" revision="codex/m681-vendor-lineage-18.1-20260928" />
+</manifest>
