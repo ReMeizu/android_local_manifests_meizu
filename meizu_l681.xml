@@ -10,5 +10,5 @@
 
   <project path="device/meizu/l681" name="android_device_meizu_l681" remote="remeizu" revision="lineage-18.1" />
   <project path="kernel/meizu/m681" name="android_kernel_meizu_mt6755-dev" remote="remeizu" revision="forge/m681-49-headers" clone-depth="1" />
-  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681-dev" remote="remeizu" revision="codex/m681-vendor-lineage-18.1-20260928" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681-dev" remote="remeizu" revision="lineage-18.1" />
 </manifest>
