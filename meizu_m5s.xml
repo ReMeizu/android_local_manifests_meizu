@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Meizu M5s (m5s / M1612, MT6753) - LineageOS 18.1 (Android 11)
-  KERNEL SAFETY: BLOCKED_UNSAFE_KERNEL (NEEDS_KERNEL_REBUILD / SAFE_NO_EBPF_A11)
-    - WARNING: Archived a11-trees/m5s 4.9 E0 prebuilt b605251322d2 carries WRONG-BOARD M5c
-      fan5405 charger driver (31 hits, bq2589=0) and is strictly REFUSED by builder!
-    - Local safe 3.18 BQ25890 kernel 4fb656867aaa (bq2589=62, fan5405=0, LCT=0, Lenovo=0)
-      eliminates the charger hazard but lacks cgroup_bpf (NEEDS_KERNEL_REBUILD).
-    - Do NOT ship without an eBPF-enabled BQ25890 kernel (or explicit ALLOW_NO_EBPF=true
-      test-only waiver on 4fb656867aaa).
-  ACCESS: vendor/meizu/m5s is PRIVATE in ReMeizu (enable SSH/PAT auth).
+  Meizu M5s (m5s, M1612, MT6753), LineageOS 18.1.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  WARNING: do not flash prebuilt kernel b605251322d2, it has the charger driver of the
+  M5c (FAN5405). This phone needs BQ25890.
+
+  Not ready: the 3.18 kernel with BQ25890 has no eBPF, which Android 11 needs.
 -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />

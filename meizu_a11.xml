@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- ReMeizu Android 11 (LineageOS 18.1) Fleet Manifest (auto-merged, 0 duplicate paths) -->
+<!--
+  All LineageOS 18.1 boards in one checkout.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  WARNING: read the notes in the file of your board before flashing. Some old
+  prebuilt kernels have the wrong charger driver.
+-->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />
 

@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Meizu M2 Note (m2note / M571, MT6753) - LineageOS 18.1 (Android 11)
-  KERNEL SAFETY: SAFE_VIA_AUTO_STAGE_SAFE (ARCHIVED PREBUILT UNSAFE — LENOVO + WRONG BQ24296!)
-    - WARNING: Archived a11-trees/m2note prebuilt kernel 87f5ec53f1bd carries Lenovo charging
-      policy AND wrong BQ24296 charger IC instead of MAX77819; strictly REFUSED by builder!
-    - MUST invoke build_a11_los18_tc.sh with AUTO_STAGE_SAFE=true (or fix_a11_safety.py)
-      to swap in verified safe eBPF replacement 7682e09d4d13 (max77819=98, bq24296=0,
-      fan5405=0, LCT=0, Lenovo=0, eBPF verified in System.map).
-    - Respect strict 1536 MiB system partition ceiling.
-  ACCESS: kernel and vendor repos are PRIVATE in ReMeizu (enable SSH/PAT auth).
+  Meizu M2 Note (m2note, M571, MT6753), LineageOS 18.1.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  WARNING: do not flash prebuilt kernel 87f5ec53f1bd, it has the wrong charger driver
+  (BQ24296). Use 7682e09d4d13 with MAX77819.
+
+  The system image must fit the stock 1536 MiB partition.
 -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />

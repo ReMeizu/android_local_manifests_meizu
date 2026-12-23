@@ -1,15 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Meizu M6T (M6T / M811, MT6750) - LineageOS 18.1 (Android 11)
-  KERNEL SAFETY: SAFE_VIA_AUTO_STAGE_SAFE (ARCHIVED PREBUILT UNSAFE — LCT BUG!)
-    - WARNING: Archived a11-trees/M6T prebuilt kernel 36fdb32cd190 carries the LCT
-      charger bug ("running test bat_temp") and is strictly REFUSED by build_a11_los18_tc.sh!
-    - MUST invoke build_a11_los18_tc.sh with AUTO_STAGE_SAFE=true (or fix_a11_safety.py
-      -staged-safe-dir) to swap in verified safe eBPF replacement 3c338532d806
-      (bq2415=88, fan5405=0, cgroup_bpf=1, LCT=0, Lenovo=0).
-  VENDOR NOTE: No dedicated android_vendor_meizu_m6t repo exists on GitHub;
-               android_device_meizu_m6t@lineage-18.1 carries vendor-blobs.mk in-tree.
-  ACCESS: kernel repo android_kernel_meizu_mt675x is PRIVATE in ReMeizu (enable SSH/PAT auth).
+  Meizu M6T (M6T, M811, MT6750), LineageOS 18.1.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  WARNING: do not flash prebuilt kernel 36fdb32cd190, it has a charging bug.
+  Use 3c338532d806.
 -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />
