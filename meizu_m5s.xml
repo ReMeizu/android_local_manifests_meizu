@@ -10,5 +10,5 @@
 
   <project path="device/meizu/m5s" name="android_device_meizu_m5s" remote="remeizu" revision="lineage-16.0" />
   <project path="kernel/meizu/m5s" name="android_kernel_meizu_mt6753" remote="remeizu" revision="lineage-16.0-m5s" clone-depth="1" />
-  <project path="vendor/meizu/m5s" name="android_vendor_meizu_m5s" remote="remeizu" revision="codex/m5s-vendor-lineage18.1-20260928" />
+  <project path="vendor/meizu/m5s" name="android_vendor_meizu_m5s" remote="remeizu" revision="lineage-18.1" />
 </manifest>
