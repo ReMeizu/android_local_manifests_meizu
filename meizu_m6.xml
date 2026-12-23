@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Meizu M6 (meizu_m6 / M711, MT6750) - LineageOS 16.0 (Android 9 Pie)
-  KERNEL SAFETY: SAFE_VERIFIED (mt6750-family-pie-r1 b435c63fe084 / 05e5e4e6725c: bq2415=88, fan5405=0, LCT=0, Lenovo=0)
-  SELINUX: permissive
-  NOTES:
-    - android_kernel_meizu_m6@lineage-16.0 contains kernel-3.18/ at repo root, matching
-      TARGET_KERNEL_SOURCE := kernel/meizu/meizu_m6/kernel-3.18.
-    - android_vendor_meizu_m6 only has branch lineage-15.1 (verified live on GitHub).
-    - Requires device/meizu/m3_meizu_m6-common (PRIVATE fleet-archive) and vendor/mediatek overlay.
+  Meizu M6 (meizu_m6, M711, MT6750), LineageOS 16.0.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  Also needs a local vendor/mediatek tree, which is not in these repositories.
+
+  The kernel source is in kernel-3.18/ inside kernel/meizu/meizu_m6.
 -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />

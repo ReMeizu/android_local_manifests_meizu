@@ -1,13 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Meizu M2 Note (m2note / M571, MT6753) - LineageOS 16.0 (Android 9 Pie)
-  KERNEL SAFETY: SAFE_VERIFIED (artifacts/los16/m2note fb56208937c5: max77819=127, bq24296=0, fan5405=0, LCT=0, Lenovo=0)
-  SELINUX: permissive
-  NOTES:
-    - android_vendor_meizu_m2note (PRIVATE) has no dedicated lineage-16.0 branch;
-      codex/m2note-vendor-lineage18.1-20260928 is the verified vendor blob branch.
-    - Also requires local vendor/mediatek overlay for LineageOS 16.0.
-  ACCESS: kernel (android_kernel_meizu_mt6753) and vendor repos are PRIVATE in ReMeizu.
+  Meizu M2 Note (m2note, M571, MT6753), LineageOS 16.0.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  Also needs a local vendor/mediatek tree, which is not in these repositories.
 -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />

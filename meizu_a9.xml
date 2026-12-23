@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- ReMeizu Android 9 (LineageOS 16.0) Fleet Manifest (auto-merged, 0 duplicate paths) -->
+<!--
+  All LineageOS 16.0 boards in one checkout.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  Also needs a local vendor/mediatek tree, which is not in these repositories.
+-->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />
 
