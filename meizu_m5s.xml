@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Meizu M5s (m5s / M1612, MT6753) - LineageOS 20.0 (Android 13)
-  KERNEL SAFETY: BLOCKED_UNSAFE_KERNEL (UNSAFE_WRONG_IC_FAN5405)
-    WARNING: Do NOT ship or flash los20 prebuilt b605251322d2 / 7c9cedd37804 — they carry
-    wrong-board M5c fan5405 driver (31 hits, bq2589=0)! Rebuild 4.9 with BQ25890+LCM/touch
-    or backport eBPF to 3.18 BQ25890 before enabling hardware builds.
-  SELINUX: permissive
-  ACCESS: vendor/meizu/m5s is PRIVATE in ReMeizu (enable SSH/PAT auth).
+  Meizu M5s (m5s, M1612, MT6753), LineageOS 20.0.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  WARNING: do not flash prebuilt kernels b605251322d2 and 7c9cedd37804, they have
+  the charger driver of the M5c (FAN5405). This phone needs BQ25890.
 -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />

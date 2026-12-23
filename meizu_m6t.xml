@@ -1,13 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Meizu M6T (M6T / M811, MT6750) - LineageOS 20.0 (Android 13)
-  KERNEL SAFETY: SAFE_VERIFIED (los20 prebuilt 3c338532d806: bq2415=88, cgroup_bpf=1, LCT=0, Lenovo=0)
-  SELINUX: permissive (BoardConfig.mk)
-  VENDOR NOTE: No dedicated ReMeizu/android_vendor_meizu_m6t repo exists on GitHub;
-               android_device_meizu_m6t@lineage-20.0 uses in-tree vendor-blobs.mk
-               (stage proprietary blobs into device/meizu/M6T/proprietary/).
-  KERNEL NOTE: android_kernel_meizu_mt675x@lineage-18.1-M6T (PRIVATE) has arch/ at root,
-               matching TARGET_KERNEL_SOURCE := kernel/meizu/M6T (headers only; boots prebuilt).
+  Meizu M6T (M6T, M811, MT6750), LineageOS 20.0.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+  Put the vendor blobs in device/meizu/M6T/proprietary/ (list: vendor-blobs.mk).
+  The kernel source is used for headers only; the build uses a prebuilt kernel.
 -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />

@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Meizu M3 Note (M681 / L681) - LineageOS 20.0 -->
-<!-- Verified copy of ReMeizu/android_local_manifests_meizu@lineage-20.0:meizu_m3note.xml -->
-<!-- NOTE: Unified M3 Note tree; verify embedded kernel has SM5414+BQ24196 charger drivers before flashing. -->
+<!--
+  Meizu M3 Note (m3note, MT6755), LineageOS 20.0. One tree for M681 and L681.
+  Before flashing, check that the kernel has the SM5414 and BQ24196 charger drivers.
+-->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />
 

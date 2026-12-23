@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Meizu M3 Note CN (m681, MT6755) - LineageOS 20.0 (Android 13)
-  KERNEL SAFETY: BLOCKED_UNSAFE_KERNEL (UNSAFE_NO_CHARGER_DRIVER)
-    WARNING: Do NOT ship or flash los20 prebuilt ce9a58acab51 (sm5414=0, bq24196=0 — zero charger drivers!).
-    Swap in a verified SM5414+BQ24196 4.9 E2 kernel passing build_a13_los20_tc.sh charger pre-gate.
-  SELINUX: permissive
-  ACCESS: vendor/meizu/m681 uses PRIVATE ReMeizu/android_vendor_meizu_m681-dev@lineage-20-treble.
+  Meizu M3 Note M681 (m681, MT6755), LineageOS 20.0.
+  Uses private ReMeizu repositories: repo sync needs a member account.
+
+  WARNING: do not flash prebuilt kernel ce9a58acab51, it has no charger driver.
+  This phone needs a kernel with the SM5414 and BQ24196 drivers.
 -->
 <manifest>
   <remote name="remeizu" fetch="https://github.com/ReMeizu" />
