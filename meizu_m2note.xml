@@ -10,5 +10,5 @@
 
   <project path="device/meizu/m2note" name="android_device_meizu_m2note" remote="remeizu" revision="lineage-16.0" />
   <project path="kernel/meizu/m2note" name="android_kernel_meizu_mt6753" remote="remeizu" revision="lineage-16.0-m2note" clone-depth="1" />
-  <project path="vendor/meizu/m2note" name="android_vendor_meizu_m2note" remote="remeizu" revision="codex/m2note-vendor-lineage18.1-20260928" />
+  <project path="vendor/meizu/m2note" name="android_vendor_meizu_m2note" remote="remeizu" revision="lineage-18.1" />
 </manifest>
