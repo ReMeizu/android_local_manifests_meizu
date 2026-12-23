@@ -23,9 +23,9 @@
   <project path="kernel/meizu/m681" name="android_kernel_meizu_mt6755-dev" remote="remeizu" revision="forge/m681-49-headers" clone-depth="1" />
   <project path="kernel/meizu/m95" name="android_kernel_meizu_mt6797-dev" remote="remeizu" revision="m685/forge/m95-fix145-kernel" clone-depth="1" />
   <project path="kernel/meizu/meizu_m6" name="android_kernel_meizu_mt675x" remote="remeizu" revision="lineage-18.1-meizu_m6" clone-depth="1" />
-  <project path="vendor/meizu/m2note" name="android_vendor_meizu_m2note" remote="remeizu" revision="codex/m2note-vendor-lineage18.1-20260928" />
+  <project path="vendor/meizu/m2note" name="android_vendor_meizu_m2note" remote="remeizu" revision="lineage-18.1" />
   <project path="vendor/meizu/m5c" name="android_vendor_meizu_m5c-archive" remote="remeizu" revision="vendor/m5c-a11-elf-dependencies-oct09" />
-  <project path="vendor/meizu/m5s" name="android_vendor_meizu_m5s" remote="remeizu" revision="codex/m5s-vendor-lineage18.1-20260928" />
-  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681-dev" remote="remeizu" revision="codex/m681-vendor-lineage-18.1-20260928" />
+  <project path="vendor/meizu/m5s" name="android_vendor_meizu_m5s" remote="remeizu" revision="lineage-18.1" />
+  <project path="vendor/meizu/m681" name="android_vendor_meizu_m681-dev" remote="remeizu" revision="lineage-18.1" />
   <project path="vendor/remeizu/meizu_mx6_m95" name="meizu_mx6_m95" remote="remeizu" revision="forge/m95-a11" />
 </manifest>
